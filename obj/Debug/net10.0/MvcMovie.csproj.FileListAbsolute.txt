@@ -364,3 +364,4 @@ C:\Users\kirub\Documents\BYU-projectcourses\.NET-CSE-325\ASP.NET\MvcMovie\bin\De
 C:\Users\kirub\Documents\BYU-projectcourses\.NET-CSE-325\ASP.NET\MvcMovie\obj\Debug\net10.0\MvcMovie.csproj.AssemblyReference.cache
 C:\Users\kirub\Documents\BYU-projectcourses\.NET-CSE-325\ASP.NET\MvcMovie\obj\Debug\net10.0\MvcMovie.csproj.Up2Date
 C:\Users\kirub\Documents\BYU-projectcourses\.NET-CSE-325\ASP.NET\MvcMovie\obj\Debug\net10.0\compressed\8151r5ozgn-{0}-x9oq1ituud-x9oq1ituud.gz
+C:\Users\kirub\Documents\BYU-projectcourses\.NET-CSE-325\ASP.NET\MvcMovie\obj\Debug\net10.0\MvcMovie.sourcelink.json
